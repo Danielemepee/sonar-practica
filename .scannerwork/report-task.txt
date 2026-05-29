@@ -1,0 +1,7 @@
+organization=danielemepee
+projectKey=danielemepee_sonar-practica
+serverUrl=https://sonarcloud.io
+serverVersion=8.0.0.88736
+dashboardUrl=https://sonarcloud.io/dashboard?id=danielemepee_sonar-practica
+ceTaskId=AZ50wr3kJiEaBnmbFwIr
+ceTaskUrl=https://sonarcloud.io/api/ce/task?id=AZ50wr3kJiEaBnmbFwIr
